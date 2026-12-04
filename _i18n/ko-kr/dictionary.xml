@@ -3502,7 +3502,6 @@
   <block id="c773b38bfd21b7a35d0d8783b04fa05f" category="inline-link">볼륨 이동 시작 명령을 사용하여 기존 볼륨에서 암호화를 활성화합니다</block>
   <block id="666b05db74464377ceeeff39f469bcde" category="paragraph"><block ref="e31e4085164f9a5d9e1c0ec1ca25fc65" prefix="" category="inline-code"></block></block>
   <block id="214d6a2680fcbe83e2c825740dae5888" category="admonition">스토리지 구성에 암호화가 활성화된 볼륨이 포함되어 있는 경우 의 단계를 수행하십시오<block ref="f72c159bffbf92db3704805be06f351f" category="inline-link-rx"></block> 를 눌러 해당 볼륨을 이동합니다.</block>
-  <block id="d59048f21fd887ad520398ce677be586" category="inline-link-macro">자세한 정보</block>
   <block id="7fbeff1dd4b772a22c3163f4be820b9c" category="cell">ASA으로 구성된 AFF A220입니다</block>
   <block id="ac8778c8e9d09a5fbedc8eed17a252ae" category="cell">ASA로 구성된 AFF A700</block>
   <block id="0814a528a6e09bdfa454da4598d03b6a" category="cell">ASA A150</block>
@@ -3941,8 +3940,6 @@ ONTAP 9.8부터<block ref="5e9ba5cfa6f3b94ec0f02e2b3ea161d9" prefix=" " category
   <block id="17ff48b429522b181dd38c99ad361c90" category="section-title">스위치 연결 클러스터에 연결합니다</block>
   <block id="ac431d04c49bd36c09bfbc24a8f894f9" category="inline-link-macro">NetApp 버그 온라인 버그 ID CONTAP-166978</block>
   <block id="f24d3bbf01666420670f76d88d0728aa" category="paragraph">기존 노드의 e0a 또는 e0b 클러스터 포트를 새 노드의 클러스터 포트에 연결할 수 없는 경우 를 참조하십시오. <block ref="7be812dd65bbd3f39bbb06fd50caac76" category="inline-link-macro-rx"></block></block>
-  <block id="33bb7bcaf48f0fdda36a26455a40a230" category="inline-link-macro">스토리지 효율성에 대해 자세히 알아보십시오</block>
-  <block id="6d6b534c9b53f9b5663ea4448a9c5c5a" category="paragraph"><block ref="7e7ac2ea54718abbfde88230c884c797" category="inline-link-macro-rx"></block>..</block>
   <block id="2b05a3de35946226b44f265788b807c9" category="cell">ONTAP부터 지원됨...</block>
   <block id="8643f1ec20c68bd9122a5e9c431fe6fe" category="cell">FAS70, FAS90</block>
   <block id="1a6c927dff2b4164c21b2d570f87ed5c" category="cell">9.15.1P3입니다</block>
@@ -3953,7 +3950,6 @@ ONTAP 9.8부터<block ref="5e9ba5cfa6f3b94ec0f02e2b3ea161d9" prefix=" " category
   <block id="6a171bc0a83fdc8cf2cad914f26e60f7" category="inline-image-macro">node1 및 node2를 node3 및 node4로 바꿉니다</block>
   <block id="3aaf8e09b00062e6ef2a6306db035456" category="paragraph"><block ref="3aaf8e09b00062e6ef2a6306db035456" category="inline-image-macro-rx" type="image"></block></block>
   <block id="ab209cb8d12b2f480578b4949df8aaa0" category="paragraph"><block ref="ab209cb8d12b2f480578b4949df8aaa0" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="75b20a9dfdabc84f9f91512eb8cfbda8" category="list-text">FAS70 및 FAS90 시스템의 경우 ONTAP는 업그레이드 전에 스토리지 효율성이 구현된 기존 씬 프로비저닝 볼륨의 스토리지 효율성만 변환합니다.</block>
   <block id="062789e6044bfae1e66a58c85ebf5281" category="paragraph"><block ref="062789e6044bfae1e66a58c85ebf5281" category="inline-image-macro-rx" type="image"></block></block>
   <block id="f52cbea23351114ee0b3b28c1c53db00" category="paragraph"><block ref="f52cbea23351114ee0b3b28c1c53db00" category="inline-image-macro-rx" type="image"></block></block>
   <block id="52c65abc1d4cdef95969c778420220da" category="paragraph">ARL을 사용하면 ONTAP을 실행하는 노드 쌍에서 루트가 아닌 애그리게이트를 동일한 클러스터의 새로운 노드로 마이그레이션하여 컨트롤러 하드웨어를 중단 없이 업그레이드할 수 있습니다. 업그레이드 중인 노드에서 호스팅되는 데이터에 액세스할 수 있습니다.</block>
@@ -4016,8 +4012,6 @@ ONTAP 9.8부터<block ref="5e9ba5cfa6f3b94ec0f02e2b3ea161d9" prefix=" " category
   <block id="e0d8a184e851ebead0da8ef2d160d077" category="cell">AFF C800 를 참조하십시오</block>
   <block id="1f402faca892747a0f6cddf437d1f59d" category="admonition">ASA R2 교체 시스템으로의 ASA 업그레이드는 지원되지 않습니다. ASA에서 ASA R2 시스템으로 데이터를 마이그레이션하는 방법에 대한 자세한 내용은 을 참조하십시오<block ref="1aa51bb167bf6182c65d56fb25d15ddf" category="inline-link-macro-rx"></block>.</block>
   <block id="730be9363075afaad4bc7b65f4d050bf" category="admonition">ASA R2 교체 시스템으로의 ASA 업그레이드는 지원되지 않습니다. ASA에서 ASA R2로 데이터를 마이그레이션하는 방법에 대한 자세한 내용은 를 참조하십시오<block ref="1aa51bb167bf6182c65d56fb25d15ddf" category="inline-link-macro-rx"></block>.</block>
-  <block id="9903e8198da89233d9c0b5d62c39d3f4" category="list-text">ONTAP 9.15.1 이상 버전에 도입된 시스템으로 업그레이드할 때 ONTAP는 기존 볼륨의 스토리지 효율성을 변환하고 하드웨어 오프로드 기능을 사용하는 새로운 스토리지 효율성 기능을 적용합니다. 이 프로세스는 자동 백그라운드 프로세스이며 시스템에 성능에 영향을 주지 않습니다.</block>
-  <block id="8563635251febb88efccfa4dc597ac2c" category="list-text">AFF A20, AFF A30, AFF A50, AFF A70, AFF A90, AFF A1K, AFF C30, AFF C60, AFF C80의 경우 ONTAP는 스토리지 효율성을 사용하지 않는 볼륨을 포함하여 기존의 모든 씬 프로비저닝 볼륨의 스토리지 효율성을 변환합니다.</block>
   <block id="18d67a42853f70b2875eaf5e8cb56d86" category="inline-link-macro">"system controller replace" 명령을 사용하여 ONTAP 9.15.1 이상에 도입된 컨트롤러 하드웨어를 업그레이드합니다</block>
   <block id="cc6089132b9a5e4af29a76834480cc1a" category="cell">AFF A50 를 참조하십시오</block>
   <block id="0bd0e673df4c14cae45a11fac30c530b" category="cell">9.16.1</block>
@@ -4052,7 +4046,6 @@ ONTAP 9.8부터<block ref="5e9ba5cfa6f3b94ec0f02e2b3ea161d9" prefix=" " category
   <block id="272a450c6ea3defcd086653ca258b1fa" category="cell">AFF C250 1호</block>
   <block id="97e088aeca6a3e2a2bc17350f34b7218" category="cell">AFF A250 1호</block>
   <block id="b2814657dfac1dabde77f882a020a961" category="cell">AFF C800 1호</block>
-  <block id="7a18c9d9684dbe0ff71dd38b402919ff" category="paragraph">1. ONTAP 9.15.1 이상에 도입된 시스템으로 업그레이드할 때 ONTAP는 스토리지 효율성을 사용하지 않는 볼륨을 포함하여 기존의 모든 씬 프로비저닝된 볼륨의 스토리지 효율성을 변환하고 하드웨어 오프로드 기능을 사용하는 새로운 스토리지 효율성 기능을 적용합니다. 이 프로세스는 자동 백그라운드 프로세스이며 시스템에 성능에 영향을 주지 않습니다.<block ref="7746afbac27a580f36b90211e9daf7d0" category="inline-link-rx"></block>..</block>
   <block id="8779820ede180142ea9a886915bf8d48" category="paragraph">NetApp는 가능하면 이전 시스템과 교체 시스템에 동일한 ONTAP 버전을 설치할 것을 권장합니다.</block>
   <block id="adc0572a61ebaa9af4ad0a72888c0550" category="paragraph">이 절차를 진행하는 동안 원래 컨트롤러 하드웨어를 교체 컨트롤러 하드웨어로 업그레이드하여 비 루트 애그리게이트를 재배치할 수 있습니다. 루트가 아닌 애그리게이트를 이전 컨트롤러 노드 간에 마이그레이션합니다. 교체 노드를 설치한 후 이전 컨트롤러 노드에서 교체 컨트롤러 노드로 비 루트 애그리게이트를 마이그레이션합니다. 업그레이드 절차 중에 업그레이드 중인 노드에서 호스팅되는 데이터에 액세스할 수 있습니다. 또한 계속 진행하면서 클러스터의 노드 간에 데이터 LIF를 마이그레이션할 수 있습니다.</block>
   <block id="609e41181c8aa12d98f7504b88c82f1b" category="paragraph">교체하는 컨트롤러 하드웨어는 기존 시스템 모델 유형에 따라 다릅니다.</block>
@@ -4100,7 +4093,6 @@ ONTAP 9.8부터<block ref="5e9ba5cfa6f3b94ec0f02e2b3ea161d9" prefix=" " category
   <block id="2102d82fe428d3bed4a9ceb68e9e0f82" category="paragraph">AFF A20으로 업그레이드하려면 먼저 컨트롤러 모듈을 IOM12 모듈과 교체하여 AFF A150 또는 AFF A220를 DS224C 쉘프로 변환해야 합니다. 을 <block ref="171f0c02e855777efc31bfbf778d3eb2" category="inline-link-macro-rx"></block>참조하십시오.</block>
   <block id="db5b0d637083aecc613ebcf8c6de30c8" category="paragraph">AFF A20, AFF A50, AFF A70 및 AFF A90는 HA 구성의 컨트롤러 2개와 단일 섀시에 온보드 디스크가 있는 통합 시스템입니다.</block>
   <block id="378260d1609d9b96d53d9fcd976221f0" category="list-text">다음 업그레이드 중 하나를 수행하고 있습니다.</block>
-  <block id="967121583f4d2a0229d569d3b7b97f41" category="list-text">ONTAP A20, AFF A30, AFF A50, AFF A70, AFF A90, AFF A1K, AFF C30, AFF C60 및 AFF C80 시스템의 경우, AFF는 스토리지 효율성을 사용하지 않는 볼륨을 포함하여 기존 씬 프로비저닝된 모든 볼륨의 스토리지 효율성을 변환합니다.</block>
   <block id="fcc98da30f9fe94aaa635e6381b72554" category="list-text">AFF A20, AFF A50, AFF A70, AFF A90, AFF A1K, FAS70 및 FAS90 시스템은 클러스터 및 HA 연결 모두에서 100GbE 네트워크 포트를 공유합니다. 이러한 시스템은 기존 클러스터 스위치에 대한 10GbE 또는 25GbE 클러스터 연결을 지원할 수 있습니다. 그러나 NetApp 10GbE 및 25GbE 스위치가 더 이상 필요하지 않은 경우 100GbE 클러스터 속도로 업데이트하는 것이 좋습니다. 자세한 내용은 다음 기술 문서를 참조하십시오.</block>
   <block id="d403eb5d1a3dd37e397850942a0e2aa1" category="paragraph">AFF A20 시스템은 클러스터 및 HA 연결 모두에서 10GbE 및 25GbE 네트워크 포트를 공유합니다. AFF A20 시스템에서 지원하는 유일한 네트워크 포트 클러스터 연결입니다.</block>
   <block id="1e08e52a85eb1ffb2284468e3498db1d" category="sidebar">AFF A250 또는 AFF C250를 교체합니다</block>
@@ -5605,4 +5597,11 @@ ONTAP 9.8부터<block ref="5e9ba5cfa6f3b94ec0f02e2b3ea161d9" prefix=" " category
   <block id="e25c139136794abce425d3fa0a956e7c" category="list-text">노드2 클러스터 LIF를 노드2 클러스터 포트로 마이그레이션합니다:</block>
   <block id="0038bfbc8a298594554dbee7e17ca566" category="paragraph"><block ref="2206b486a3e9547383ad932f7fc33509" prefix="" category="inline-code"></block></block>
   <block id="d4ca4de004c509fdca6f6baba9d067b3" category="cell">9.11.1 이상</block>
+  <block id="7fb1ba83d620810ba785533f8ed257ed" category="inline-link-macro">볼륨의 액티브 파일 시스템 크기를 늘립니다</block>
+  <block id="dc409ddc5e4f57b2644cd47372db8131" category="list-text">ONTAP 9.19.1 이하 버전을 실행 중이고 8k 적응형 압축을 사용하는 시스템에서 QuickAssist 기술 및 32k 압축을 지원하는 시스템으로 볼륨을 이동하는 경우, 볼륨을 이동하기 전에 <block ref="96cbc197af761b2cc9ca734707c09858" category="inline-link-macro-rx"></block> 해야 합니다.</block>
+  <block id="bf7c7f7216ea3bf75b02bfda9e209e05" category="inline-link-macro">QuickAssist 기술과 32k 압축을 지원하는 AFF 및 FAS 플랫폼</block>
+  <block id="59067254bf7855a2d4c1f8c71bf9a19a" category="paragraph"><block ref="f446cfe4c97b4e0d530301180785c538" category="inline-link-macro-rx"></block>에 대해 알아보십시오</block>
+  <block id="6d63312a8ff864202d7db9632f0c3194" category="inline-link-macro">QAT 및 전용 오프로드 프로세서 스토리지 효율성을 지원하는 시스템에 대해 자세히 알아보세요</block>
+  <block id="84bc98f81c562505a3343c90d0f0dcc2" category="list-text">QuickAssist Technology (QAT)를 지원하지 않는 시스템에서 지원하는 시스템으로 업그레이드할 경우, ONTAP은 전용 오프로드 프로세서를 사용하여 기존 볼륨의 스토리지 효율성을 8k 적응형 압축에서 32k 데이터 압축으로 변환합니다. 전용 오프로드 프로세서 스토리지 효율성을 위해서는 QAT가 필수적이며, 지원되는 시스템에서는 기본적으로 활성화되어 있습니다. <block ref="9b7428bc8fa4ce8b620bca09c918bec9" category="inline-link-macro-rx"></block>.</block>
+  <block id="4686d3dbd1aa1112fd72f18713f6174d" category="paragraph">^1^ QuickAssist Technology(QAT)를 지원하지 않는 시스템에서 지원하는 시스템으로 업그레이드할 경우, ONTAP은 전용 오프로드 프로세서를 사용하여 기존 볼륨의 스토리지 효율성을 8k 적응형 압축에서 32k 데이터 압축으로 변환합니다. 전용 오프로드 프로세서 스토리지 효율성을 위해서는 QAT가 필요하며, 지원되는 시스템에서는 기본적으로 활성화되어 있습니다. <block ref="9b7428bc8fa4ce8b620bca09c918bec9" category="inline-link-macro-rx"></block>.</block>
 </blocks>

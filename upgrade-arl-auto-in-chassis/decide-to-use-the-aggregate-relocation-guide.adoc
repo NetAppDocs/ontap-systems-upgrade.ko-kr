@@ -132,7 +132,7 @@ CAUTION: 이 절차는 다음 업그레이드 구성에만 엄격하게 적용�
 
 | FAS9000 | FAS9500 | 9.10.1P10, 9.11.1P6 이상 
 |===
-1. ONTAP 9.15.1 이상에 도입된 시스템으로 업그레이드할 때 ONTAP는 스토리지 효율성을 사용하지 않는 볼륨을 포함하여 기존의 모든 씬 프로비저닝된 볼륨의 스토리지 효율성을 변환하고 하드웨어 오프로드 기능을 사용하는 새로운 스토리지 효율성 기능을 적용합니다. 이 프로세스는 자동 백그라운드 프로세스이며 시스템에 성능에 영향을 주지 않습니다. https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["자세한 정보"^]..
+^1^ QuickAssist Technology(QAT)를 지원하지 않는 시스템에서 지원하는 시스템으로 업그레이드할 경우, ONTAP은 전용 오프로드 프로세서를 사용하여 기존 볼륨의 스토리지 효율성을 8k 적응형 압축에서 32k 데이터 압축으로 변환합니다. 전용 오프로드 프로세서 스토리지 효율성을 위해서는 QAT가 필요하며, 지원되는 시스템에서는 기본적으로 활성화되어 있습니다. link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["QAT 및 전용 오프로드 프로세서 스토리지 효율성을 지원하는 시스템에 대해 자세히 알아보세요"^].
 
 ^2^ AFF A200 및 FAS2620 시스템은 9.11.1 이후의 ONTAP 버전을 지원하지 않습니다.
 

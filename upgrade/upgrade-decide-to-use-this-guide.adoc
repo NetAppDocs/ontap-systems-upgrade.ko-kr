@@ -18,15 +18,7 @@ summary: 이 내용은 스토리지 또는 볼륨을 이동하여 클러스터�
 [NOTE]
 ====
 * ASA R2 교체 시스템으로의 ASA 업그레이드는 지원되지 않습니다. ASA에서 ASA R2 시스템으로 데이터를 마이그레이션하는 방법에 대한 자세한 내용은 을 참조하십시오link:https://docs.netapp.com/us-en/asa-r2/install-setup/set-up-data-access.html["SAN 호스트에서 ASA R2 스토리지 시스템으로의 데이터 액세스가 가능합니다"^].
-* ONTAP 9.15.1 이상 버전에 도입된 시스템으로 업그레이드할 때 ONTAP는 기존 볼륨의 스토리지 효율성을 변환하고 하드웨어 오프로드 기능을 사용하는 새로운 스토리지 효율성 기능을 적용합니다. 이 프로세스는 자동 백그라운드 프로세스이며 시스템에 성능에 영향을 주지 않습니다.
-+
-** AFF A20, AFF A30, AFF A50, AFF A70, AFF A90, AFF A1K, AFF C30, AFF C60, AFF C80의 경우 ONTAP는 스토리지 효율성을 사용하지 않는 볼륨을 포함하여 기존의 모든 씬 프로비저닝 볼륨의 스토리지 효율성을 변환합니다.
-** FAS70 및 FAS90 시스템의 경우 ONTAP는 업그레이드 전에 스토리지 효율성이 구현된 기존 씬 프로비저닝 볼륨의 스토리지 효율성만 변환합니다.
-+
-link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["스토리지 효율성에 대해 자세히 알아보십시오"^]..
-
-
-
+* QuickAssist Technology (QAT)를 지원하지 않는 시스템에서 지원하는 시스템으로 업그레이드할 경우, ONTAP은 전용 오프로드 프로세서를 사용하여 기존 볼륨의 스토리지 효율성을 8k 적응형 압축에서 32k 데이터 압축으로 변환합니다. 전용 오프로드 프로세서 스토리지 효율성을 위해서는 QAT가 필수적이며, 지원되는 시스템에서는 기본적으로 활성화되어 있습니다. link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["QAT 및 전용 오프로드 프로세서 스토리지 효율성을 지원하는 시스템에 대해 자세히 알아보세요"^].
 * ONTAP 9.8에서는 자동 포트 배치 기능이 도입되어 하드웨어 업그레이드 절차가 단순화되었습니다.
 
 
